@@ -22,6 +22,12 @@ The wallet interface is built with Vue 3 and Vite and ships prebuilt in `web/dis
 
 ---
 
+## Support
+
+This project is free and will stay that way. If it saved you some time and you'd like to say thanks, you can buy me a coffee. Most of what comes in is passed on to stray animals, children fighting cancer and women affected by violence, so even a small coffee goes a long way.
+
+<a href="https://buymeacoffee.com/vezironidev"><img src=".github/assets/bmc-button.svg" alt="Buy me a coffee" height="48"></a>
+
 ## Features
 
 - **Wallet item**: using the `wallet` item (or the `/cuzdan` command) opens the wallet. Every wallet gets its own ID the first time it is opened, stored in the item's metadata, so the cards stay inside that wallet. Hand the wallet to someone else and the cards go with it.
@@ -250,12 +256,6 @@ pnpm build
 The build is written to `web/dist`, which the resource loads as its `ui_page`.
 
 To work on the interface in a browser, run `pnpm dev` in `web`. Outside FiveM the UI opens in English with mock data from `web/src/mock.ts`, and "show to nearby" previews the receiving side on the same screen. In game the interface asks the client script for the `ui.*` locale texts when it loads and again whenever the language changes; the English fallbacks in `web/src/lib/i18n.ts` are only used outside FiveM or for a missing key.
-
-## Support
-
-This project is free and will stay that way. If it saved you some time and you'd like to say thanks, you can buy me a coffee. Most of what comes in is passed on to stray animals, children fighting cancer and women affected by violence, so even a small coffee goes a long way.
-
-<a href="https://buymeacoffee.com/vezironidev"><img src=".github/assets/bmc-button.svg" alt="Buy me a coffee" height="48"></a>
 
 ## License
 
